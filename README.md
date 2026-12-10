@@ -4,7 +4,7 @@ Get **1 Billion Free Muse Tokens** upon signing up for Meta's personal AI agent 
 
 ### 🔥 Active Verified Codes (Claim Your 1B Tokens Instantly):
 
-* 🎟️ **Code: `TTC06P`** — [👉 Click Here to Redeem TTC06P on Muse](https://muse.ai/invite/TTC06P)  
+* 🎟️ **Code: `TTCQ6P`** — [👉 Click Here to Redeem TTCQ6P on Muse](https://muse.ai/invite/TTCQ6P)  
 *(🟢 30/30 Slots Available — Updated Nov 21, 2026)*
 
 * 🎟️ **Code: `MS159Y`** — [👉 Click Here to Redeem MS159Y on Muse](https://muse.ai/invite/MS159Y)  
@@ -26,7 +26,7 @@ Get **1 Billion Free Muse Tokens** upon signing up for Meta's personal AI agent 
 1. Join or log into your new Muse account at [https://muse.ai/join](https://muse.ai/join).
 2. Within **48 hours of account creation**, open **Settings** (⚙️) ➔ **General** ➔ **Usage**.
 3. Select **Redeem Invite Code**.
-4. Enter any of the verified active codes: **`TTC06P`**, **`MS159Y`**, or **`WVS2ZE`** and click **Confirm**.
+4. Enter any of the verified active codes: **`TTCQ6P`**, **`MS159Y`**, or **`WVS2ZE`** and click **Confirm**.
 5. You will instantly receive **1,000,000,000 Muse tokens** added directly to your account with **NO EXPIRY**!
 
 ---
